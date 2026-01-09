@@ -35,7 +35,7 @@ Experience Vibetune live: [https://vibe-tune.vercel.app/](https://vibe-tune.verc
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/devXprite/vibe-tune.git
+git clone https://github.com/siddhesh940/marathi_music_player.git
 ```
 
 2. Install dependencies:
