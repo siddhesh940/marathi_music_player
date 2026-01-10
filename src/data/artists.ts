@@ -82,6 +82,51 @@ export const artists: Artist[] = [
         name: 'Vaibhav Tatwawadi',
         image: null,
     },
+    {
+        id: 'dj-kiran-ng',
+        name: 'DJ Kiran NG',
+        image: null,
+    },
+    {
+        id: 'traditional',
+        name: 'Traditional',
+        image: null,
+    },
+    {
+        id: 'amitraj',
+        name: 'Amitraj',
+        image: null,
+    },
+    {
+        id: 'dj-shubham-k',
+        name: 'DJ Shubham K',
+        image: null,
+    },
+    {
+        id: 'mr-jat',
+        name: 'Mr Jat',
+        image: null,
+    },
+    {
+        id: 'chinmay-mandlekar',
+        name: 'Chinmay Mandlekar',
+        image: null,
+    },
+    {
+        id: 'dj-piyush-kolhapur',
+        name: 'DJ Piyush Kolhapur',
+        image: null,
+    },
+    {
+        id: 'mahesh-manjrekar',
+        name: 'Mahesh Manjrekar',
+        image: null,
+    },
+    {
+        id: 'shreyas-talpade',
+        name: 'Shreyas Talpade',
+        image: null,
+    },
 ];
 
 export const getArtistById = (id: string): Artist | undefined => {
