@@ -127,6 +127,21 @@ export const artists: Artist[] = [
         name: 'Shreyas Talpade',
         image: null,
     },
+    {
+        id: 'aagri-koli-artist',
+        name: 'Aagri Koli Artist',
+        image: null,
+    },
+    {
+        id: 'kids-artist',
+        name: 'Kids Artist',
+        image: null,
+    },
+    {
+        id: 'rock-marathi-artist',
+        name: 'Rock Marathi Artist',
+        image: null,
+    },
 ];
 
 export const getArtistById = (id: string): Artist | undefined => {
